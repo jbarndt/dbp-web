@@ -187,20 +187,12 @@
 	}
 	@media only screen and (max-width: 1336px) {
 		&.prev {
-			left: 25px;
-			width: 26px;
-		}
-		&.next {
-			right: 25px;
-			width: 26px;
-		}
-	}
-	@media only screen and (max-width: 1110px) {
-		&.prev {
 			left: 0;
+			width: 26px;
 		}
 		&.next {
 			right: 0;
+			width: 26px;
 		}
 	}
 	&:not(.disabled) {
